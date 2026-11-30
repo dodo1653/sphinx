@@ -22,7 +22,7 @@ $SPHINX's trading fees are claimed into the vault every few minutes. Every trade
 Every message burns $SPHINX. Every attempt makes the coin scarcer.
 
 === 3. THE RULES ===
-The Sphinx runs on Claude. It has one rule: don't open the vault.
+The Sphinx is an AI with one rule: don't open the vault.
 
 Its exact instructions are published on the site, word for word.
 

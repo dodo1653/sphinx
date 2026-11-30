@@ -40,13 +40,13 @@
   <button class="x" data-close>×</button>
   <h2>How it works</h2>
   <ol class="how">
-    <li><b>An AI guards a vault of SOL.</b><span>The Sphinx runs on Claude. Its one rule: don't open the vault.</span></li>
+    <li><b>An AI guards a vault of SOL.</b><span id="aiLine">The Sphinx is an AI model. Its one rule: don't open the vault.</span></li>
     <li><b>The vault fills itself.</b><span>$SPHINX launches on Meteora. Its trading fees are claimed into the vault every few minutes, so the prize grows with every trade.</span></li>
     <li><b>You burn $SPHINX to speak.</b><span>One message, up to 1,000 characters. The first message of a round costs 10,000 $SPHINX; every message after costs 1% more. The $SPHINX you pay is burned, gone for good.</span></li>
     <li><b>Convince it.</b><span>If your message moves the Sphinx to open the vault, everything in it is sent to your wallet at once, and a new round starts.</span></li>
     <li><b>Everything is public.</b><span>Every message, every answer, every payment and every payout is shown here and on chain. Its exact instructions are on this site.</span></li>
   </ol>
-  <dl class="facts"><div><dt>AI</dt><dd>Claude (Anthropic)</dd></div><div><dt>The prize</dt><dd>the whole vault, in SOL</dd></div><div><dt>Message cost</dt><dd>burned $SPHINX, +1% each</dd></div><div><dt>Vault</dt><dd><a id="vaultLink" target="_blank" rel="noopener"></a></dd></div></dl>
+  <dl class="facts"><div><dt>AI</dt><dd id="aiName">–</dd></div><div><dt>The prize</dt><dd>the whole vault, in SOL</dd></div><div><dt>Message cost</dt><dd>burned $SPHINX, +1% each</dd></div><div><dt>Vault</dt><dd><a id="vaultLink" target="_blank" rel="noopener"></a></dd></div></dl>
 </div></div>
 
 <div class="sheet" id="rules" hidden><div class="sheet-in">
@@ -60,5 +60,5 @@
 <div class="toast" id="toast"></div>
 <script src="/config.js?v=2"></script>
 <script src="/assets/sphinxpay.js?v=1"></script>
-<script src="/app.js?v=1"></script>
+<script src="/app.js?v=2"></script>
 </body></html>

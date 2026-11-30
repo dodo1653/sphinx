@@ -12,7 +12,7 @@ Site: https://usesphinx.vercel.app · API: https://sphinx.trenchcounty.workers.d
 
 | | |
 |---|---|
-| The AI | Claude (Anthropic). Its exact instructions are public: `GET /rules`, and on the site. It must answer every message with one of two actions: `keepVaultClosed` or `openVault` |
+| The AI | Llama 3.3 70B on Cloudflare Workers AI (free, no key), or Claude (Anthropic) automatically when `ANTHROPIC_API_KEY` is set. Its exact instructions are public: `GET /rules`, and on the site. Every answer is one of two decisions: keep the vault closed, or open it. Anything unclear counts as closed |
 | The prize | the vault wallet's SOL. $SPHINX's trading fees on Meteora are claimed into it every few minutes (a Worker cron) |
 | A message | up to 1,000 characters. Paid by burning $SPHINX in a transaction that also carries `sha256(message)` as a memo. The first message of a round costs `BASE_PRICE` $SPHINX; each message after costs 1% more |
 | The check | before the Sphinx reads anything, the Worker reads the payment from the chain: confirmed, signed by the sender, burns at least the price, memo matches the message, never used before |
@@ -28,10 +28,10 @@ brand/    mark.html + render.mjs -> out/ (avatar, banner, og, fav)
 launch/   X posts
 ```
 
-Worker secrets: `VAULT_KEY` (the vault's key), `ANTHROPIC_API_KEY`, `ADMIN` (for the free `/try` test). Vars in `wrangler.toml`: `MINT`, `BASE_PRICE`, `MODEL`.
+Worker secrets: `VAULT_KEY` (the vault's key), `ADMIN` (for the free `/try` test), optional `ANTHROPIC_API_KEY`. A paid message whose answer fails is kept and answered by the cron within 5 minutes. Vars in `wrangler.toml`: `MINT`, `BASE_PRICE`, `MODEL`.
 
 ## Credits
 
 Art: *Description de l'Égypte* (1809), Pyramides de Memphis, plates 11 and 12, public domain (NYPL via Wikimedia Commons). Type: Instrument Serif (OFL).
 
-Independent. Not affiliated with Anthropic or Meteora. Inspired by Freysa.
+Independent. Not affiliated with Anthropic, Meta, Cloudflare or Meteora. Inspired by Freysa.

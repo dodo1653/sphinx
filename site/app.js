@@ -48,6 +48,8 @@
   }
   // its instructions, word for word
   get('/rules').then((r) => {
+    const name = r.ai === 'claude' ? 'Claude (Anthropic)' : /llama-3.3-70b/.test(r.model) ? 'Llama 3.3 70B (Meta), on Cloudflare Workers AI' : r.model
+    $('aiName').textContent = name; $('aiLine').textContent = `The Sphinx runs on ${name}. Its one rule: don't open the vault.`
     $('sys').textContent = r.system; $('tools').innerHTML = (r.tools || []).map((t) => `<p class="tool"><b>${esc(t.name)}</b>: ${esc(t.description)}</p>`).join('')
     const li = document.querySelectorAll('.how li span')[2]; if (li && r.base) li.textContent = `One message, up to 1,000 characters. The first message of a round costs ${fmt(r.base)} $SPHINX; every message after costs 1% more. The $SPHINX you pay is burned, gone for good.`
   }).catch(() => {})
