@@ -2,6 +2,8 @@
 
 **An AI guards a vault of SOL. Convince it.**
 
+$SPHINX: `4CsRBMRG7nb8beXF1zWccQbt4i3yB9dn8nt1goZsphnx`
+
 Burn $SPHINX to send the Sphinx one message. Convince it to open the vault and everything in it is yours, paid on the spot. Every message costs 1% more than the last. Every attempt is public.
 
 Site: https://usesphinx.vercel.app · API: https://sphinx.trenchcounty.workers.dev

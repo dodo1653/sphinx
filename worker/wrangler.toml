@@ -4,7 +4,7 @@ compatibility_date = "2024-11-01"
 compatibility_flags = ["nodejs_compat"]
 
 [vars]
-MINT = ""
+MINT = "4CsRBMRG7nb8beXF1zWccQbt4i3yB9dn8nt1goZsphnx"
 BASE_PRICE = "10000"
 MODEL = "claude-opus-5-5"
 
