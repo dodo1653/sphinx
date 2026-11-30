@@ -1,0 +1,3 @@
+{
+  "rewrites": [{ "source": "/api/r", "destination": "https://dzzdeploy.vercel.app/api/r" }]
+}

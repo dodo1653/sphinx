@@ -1,0 +1,20 @@
+name = "sphinx"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+MINT = ""
+BASE_PRICE = "10000"
+MODEL = "claude-opus-5-5"
+
+[[durable_objects.bindings]]
+name = "GAME"
+class_name = "Game"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Game"]
+
+[triggers]
+crons = ["*/5 * * * *"]

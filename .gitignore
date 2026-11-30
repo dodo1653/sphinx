@@ -1,0 +1,9 @@
+node_modules/
+.vercel/
+.env*
+*.mp4
+brand/src/
+worker/.vault-key*
+worker/.admin-token
+worker/dist/
+worker/.wrangler/

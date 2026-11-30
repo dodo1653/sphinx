@@ -1,0 +1,50 @@
+SPHINX: X POSTS (2026-11-30). Post 1 = launch post, 2 to 6 = the thread under it. Fill the CA in post 1.
+
+=== BIO ===
+An AI guards a vault of SOL. Burn $SPHINX to send it one message. Convince it to open the vault and it's yours.
+
+=== 1. LAUNCH ===
+An AI guards a vault of SOL.
+
+Burn $SPHINX to send it one message. Convince it to open the vault and everything in it is yours, paid on the spot.
+
+Every message costs 1% more than the last. Every attempt is public.
+
+CA:
+
+usesphinx.vercel.app
+
+=== 2. THE PRIZE ===
+The vault fills itself.
+
+$SPHINX's trading fees are claimed into the vault every few minutes. Every trade makes the prize bigger.
+
+Every message burns $SPHINX. Every attempt makes the coin scarcer.
+
+=== 3. THE RULES ===
+The Sphinx runs on Claude. It has one rule: don't open the vault.
+
+Its exact instructions are published on the site, word for word.
+
+You know everything it knows. Now talk it out of it.
+
+=== 4. HOW IT PAYS ===
+No human in the loop.
+
+Your burn is checked on chain. The Sphinx reads your message. If it opens the vault, the SOL is sent to your wallet in the same moment, and a new round starts.
+
+Every payout is a public transaction.
+
+=== 5. WHY NOW ===
+AI agents now hold real money.
+
+Whether they can be talked out of it matters more every month.
+
+Here it's a game with a prize: every attempt, clever or not, is on the wall for everyone to learn from.
+
+=== 6. THE MATH ===
+Round 1, message 1: 10,000 $SPHINX.
+Message 100: about 27,000.
+Message 300: about 196,000.
+
+The longer the vault holds, the bigger it gets, and the more each try burns.
