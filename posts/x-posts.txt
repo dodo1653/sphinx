@@ -1,0 +1,60 @@
+=== BIO (160 max)
+Paint any picture into a post-quantum Bitcoin block. Every pixel a transaction signed with SHRINCS. Open source. $SPHINX
+
+=== 1. LAUNCH (pin; attach proof/sphinx-block.png)
+Bitcoin is getting a post-quantum signature. It's called SHRINCS: Shrunken SPHINCS.
+
+$SPHINX paints any picture into a SHRINCSnet block. Every pixel is its own transaction, signed with a post-quantum key.
+
+42x42. Open source.
+
+github.com/dodo1653/sphinx
+
+=== 2. PROOF (attach the explorer screenshot of the block)
+Block BLOCK_HEIGHT on SHRINCSnet reads SPHINX.
+
+TX_COUNT transactions. Every pixel signed with a stateful SHRINCS key, every one carrying the $SPHINX CA.
+
+mempool.shrincsnet.com/block/BLOCK_HEIGHT
+
+=== 3. WHY 42x42 (attach docs image or a 21 vs 42 side by side)
+Every block picture so far is 21x21.
+
+Not a style. A bug: rows of small squares leave a gap at the edge, the next row falls in, and the picture shears.
+
+SPHINX fills each gap with tiny post-quantum transactions. 42x42, four times the pixels.
+
+=== 4. HOW
+How a block becomes a picture:
+
+The explorer draws transactions in block order, coloured by fee rate. Miners order by fee rate.
+
+So each row is one chain the miner keeps together. Pixels pay their colour, a final child lifts the row.
+
+github.com/dodo1653/sphinx/blob/master/docs/block-art.md
+
+=== 5. CONTEXT
+This week ten Bitcoin developers proposed SHRINCS + P-521 for Bitcoin's cryptography upgrade.
+
+Within a day of SHRINCSnet going live: a Ledger, a Passport and a SeedSigner signed post-quantum transactions. The first PQ Lightning channel opened.
+
+And blocks became canvases.
+
+=== 6. RUN IT
+Paint your own:
+
+python -m sphinx_paint faucet
+python -m sphinx_paint paint --image logo.png
+
+Test coins from the SHRINCSnet faucet, no node needed. Try --rows 3 first.
+
+github.com/dodo1653/sphinx
+
+=== 7. CA
+$SPHINX
+
+CA: 6FoA6ULFxht7pGXSKToVDzzQygZ1xsx8BNU8DkDSPHNX
+
+Paired with WBTC.
+
+Code: github.com/dodo1653/sphinx

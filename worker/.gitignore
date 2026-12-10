@@ -1,6 +1,0 @@
-node_modules/
-dist/
-.wrangler/
-.vault-key*
-.dev.vars
-.admin-token
