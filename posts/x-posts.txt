@@ -128,84 +128,90 @@ CA: GeSnTAxJpxJbFa8hec2hBiTjseCQDoqrixByxSuSPNCS
 
 Paired with WBTC.
 
-=== J. VIDEO (attach film/sphincs-demo.mp4)
-How $SPHINCS turns a picture into a post-quantum Bitcoin block:
+=== TREND 1 (attach film/sphincs-demo.mp4)
+Quantum Pepe got painted into a Bitcoin block at 21x21.
 
-1. fit it to 42x42 fee rates
-2. one transaction chain per row
-3. sign every pixel with SHRINCS
-4. broadcast right after a block
+We doubled it. 42x42.
 
-The explorer draws the rest. Every frame here comes from the painter's own code.
-
-=== K. ONE COMMAND
-What the program does in one command:
-
-python -m sphincs_paint paint --levels art/sphinx.json
-
-It makes 42 post-quantum wallets, funds them in one transaction, signs 1,931 transactions and lands them in a single block.
-
-=== L. WHY A SPHINX
-Why a sphinx?
-
-SHRINCS means Shrunken SPHINCS, the hash-based signature Bitcoin may adopt against quantum computers.
-
-So our first full block is the Sphinx of Giza, from an 1809 engraving, painted pixel by pixel with SPHINCS signatures.
-
-=== M. ONE PIXEL
-Every pixel is a real Bitcoin transaction:
-
-317.25 vB
-one SHRINCS signature, 628 bytes
-32 bytes of OP_RETURN carrying the $SPHINCS CA
-a fee set to the exact rate of its colour
-
-1,764 of them make the picture.
-
-=== N. STATEFUL KEYS
-SHRINCS keys are stateful. Sign twice with the same one-time leaf and you leak the key.
-
-So the painter writes its signing counter to disk before every signature. It can crash at any point and still never sign twice.
-
-=== O. ORDER
-The hard part isn't signing. It's order.
-
-Miners take transactions by fee rate. The explorer draws them in block order.
-
-So each row's last transaction pays enough to make the whole row one chunk, and the rows land in the order we chose.
-
-=== P. NEW LOOK (attach brand/out/quantum-avatar.png or qbanner.png)
-New look.
-
-The Sphinx of Giza from the 1809 Description de l'Egypte, dissolving into a SHRINCSnet block.
-
-Old stone, new signatures. $SPHINCS
-
-=== Q. PREVIEW
-Preview before you spend a coin:
-
-python -m sphincs_paint preview --image logo.png
-
-It draws your picture exactly the way the block explorer will and tells you the cost in test BTC.
-
-The sphinx costs 0.70.
-
-=== R. 42 NOT 21
-Every block picture on SHRINCSnet so far is 21x21.
-
-Ours are 42x42: four times the pixels on the same canvas, because we fill the gap the explorer leaves at the end of every row with tiny post-quantum transactions.
-
-=== S. NUMBERS
-The sphinx block in numbers:
-
-1,764 pixels
-125 fillers
-42 rows, 42 children
-1,931 transactions
-600,600 vB
-1 block
+Every pixel a post-quantum transaction. Open source.
 
 $SPHINCS
+
+=== TREND 2
+Bitcoin devs: here's a quantum-proof signature.
+
+CT: cool, can it draw a frog?
+
+Yes. 1,764 pixels of it.
+
+$SPHINCS
+
+=== TREND 3
+Everyone's posting block art.
+
+Nobody open-sourced the painter.
+
+Now someone has. One command, your picture, a post-quantum Bitcoin block.
+
+github.com/dodo1653/sphinx
+
+=== TREND 4
+21x21 was never the limit. It was a bug.
+
+Small squares leave a gap at the end of every row and the picture shears.
+
+We fill the gap. 4x the pixels on the same block.
+
+$SPHINCS
+
+=== TREND 5
+Your PFP.
+Signed with a quantum-proof key.
+Mined into Bitcoin.
+
+python -m sphincs_paint paint --image pfp.png
+
+$SPHINCS
+
+=== TREND 6
+The first post-quantum Bitcoin network went live and people immediately used it to draw memes.
+
+Correct use of technology.
+
+We made it 4x sharper. $SPHINCS
+
+=== TREND 7
+SHRINCS = Shrunken SPHINCS.
+
+We're the full-size one.
+
+$SPHINCS
+
+=== TREND 8
+Q-day is coming for every old Bitcoin key.
+
+Pepe already moved to SHRINCS.
+
+$SPHINCS
+
+=== TREND 9
+Every pixel we paint carries the $SPHINCS CA.
+
+One block = 1,764 copies of the coin, written into post-quantum Bitcoin.
+
+=== TREND 10 (community)
+Reply with a picture.
+
+Best one gets painted into the next SHRINCSnet block, 42x42, every pixel signed post-quantum.
+
+$SPHINCS
+
+=== TREND 11 (attach film/sphincs-demo.mp4)
+Picture in.
+1,931 post-quantum transactions out.
+One Bitcoin block.
+
+Watch it draw. $SPHINCS
 
 === T. CA
 $SPHINCS
