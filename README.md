@@ -12,7 +12,7 @@ Every pixel is its own transaction, signed with a SHRINCS key.</p>
 <a href="#run-it">Run it</a>
 </p>
 
-<p align="center"><code>$SPHINCS · 6FoA6ULFxht7pGXSKToVDzzQygZ1xsx8BNU8DkDSPHNX</code><br>Paired with WBTC</p>
+<p align="center"><code>$SPHINCS · EBkZDKWpj3b8FTmWfDYkbjm3zhyP1EKLZMtYuELxSPHX</code><br>Paired with WBTC</p>
 
 ---
 
@@ -102,7 +102,7 @@ python -m sphincs_paint verify 791 --out block_791.png
 
 ## $SPHINCS
 
-- **CA:** `6FoA6ULFxht7pGXSKToVDzzQygZ1xsx8BNU8DkDSPHNX`
+- **CA:** `EBkZDKWpj3b8FTmWfDYkbjm3zhyP1EKLZMtYuELxSPHX`
 - **Pair:** WBTC
 - **X:** [@SPHINCSBTC](https://x.com/SPHINCSBTC)
 

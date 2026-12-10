@@ -53,7 +53,7 @@ github.com/dodo1653/sphinx
 === 7. CA
 $SPHINCS
 
-CA: 6FoA6ULFxht7pGXSKToVDzzQygZ1xsx8BNU8DkDSPHNX
+CA: EBkZDKWpj3b8FTmWfDYkbjm3zhyP1EKLZMtYuELxSPHX
 
 Paired with WBTC.
 
