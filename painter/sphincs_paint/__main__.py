@@ -12,7 +12,7 @@ import os
 
 from . import chain, explorer, plan as P
 
-CA = "EBkZDKWpj3b8FTmWfDYkbjm3zhyP1EKLZMtYuELxSPHX"
+CA = "GeSnTAxJpxJbFa8hec2hBiTjseCQDoqrixByxSuSPNCS"
 B58 = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz"
 
 FONT = {  # 5 x 7
