@@ -66,7 +66,7 @@ Live on SHRINCSnet:
 | Block | What | Result |
 |---|---|---|
 | [806](https://mempool.shrincsnet.com/block/00000140242e0abe0f31b9bbd0ed276d0c759f86883c7b36c3afe8f5052862a4) | first run: the bottom 3 rows | 137 of 137 transactions in the block, in exactly the planned order |
-| *next* | SPHINCS wordmark, 42 × 42 | painting now |
+| *next* | SPHINCS wordmark, 42 × 42 | queued |
 
 Every row wallet was funded in one transaction signed with a SHRINCS key: [`44859ba2…4018215`](https://mempool.shrincsnet.com/tx/44859ba2b0e100944eea20147950157e2cac2fc9f1969d159ec383adf4018215).
 
