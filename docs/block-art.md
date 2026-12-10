@@ -1,8 +1,8 @@
 # How a picture gets into a Bitcoin block
 
-A block explorer draws a block as a field of squares, one per transaction. Block art is a block whose transactions were built so that this field shows a picture. This page explains exactly how the explorer SHRINCSnet runs (mempool v3.3.2) turns a block into squares, and how SPHINX builds a block that turns into the picture it wants.
+A block explorer draws a block as a field of squares, one per transaction. Block art is a block whose transactions were built so that this field shows a picture. This page explains exactly how the explorer SHRINCSnet runs (mempool v3.3.2) turns a block into squares, and how SPHINCS builds a block that turns into the picture it wants.
 
-Everything here was checked against the live explorer: `painter/sphinx_paint/explorer.py` redraws real SHRINCSnet blocks square for square.
+Everything here was checked against the live explorer: `painter/sphincs_paint/explorer.py` redraws real SHRINCSnet blocks square for square.
 
 ## 1. What the explorer draws
 
@@ -54,7 +54,7 @@ Rows get slightly different rates (R, R − 0.05, R − 0.1, …), so they come 
 
 42 squares of 2 units fill 84 of the 86 units, which leaves a 2×2 gap at the end of every band. The next row's first square fits exactly into that gap and shifts every row after it by one square. The picture shears diagonally. The safe workaround is fat 4×4 squares, 21 per row. That is why the block art so far is 21×21.
 
-SPHINX closes each band itself. After its 42 pixels, every chain adds **1×1 fillers**: post-quantum spends without the OP_RETURN (274 vB, under the 287.7 vB line). With the child that makes four 1×1 cells, or three in the bottom band, where the coinbase already takes one. The explorer places 1×1 squares lowest row first, so they drop exactly into the gap. Every band is full before the next one starts, so **42×42 pixels fill the whole 86×86 canvas, four times the pixels of a 21×21 block.**
+SPHINCS closes each band itself. After its 42 pixels, every chain adds **1×1 fillers**: post-quantum spends without the OP_RETURN (274 vB, under the 287.7 vB line). With the child that makes four 1×1 cells, or three in the bottom band, where the coinbase already takes one. The explorer places 1×1 squares lowest row first, so they drop exactly into the gap. Every band is full before the next one starts, so **42×42 pixels fill the whole 86×86 canvas, four times the pixels of a 21×21 block.**
 
 ## 5. What a painting costs
 
@@ -63,7 +63,7 @@ All amounts are test coins from the public SHRINCSnet faucet.
 - **Pixels:** each pays its colour (for example dark green at 0.5 sat/vB, or orange at about 110 sat/vB).
 - **Children:** each row's child tops the row up to R.
 - **Funding:** one transaction funds all 42 row wallets, and each row's leftover (1,000 sat) goes back home.
-- **Total:** the SPHINX wordmark costs about 0.44 test BTC, under half of one faucet claim.
+- **Total:** the SPHINCS wordmark costs about 0.44 test BTC, under half of one faucet claim.
 
 ## 6. Keys
 

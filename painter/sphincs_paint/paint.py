@@ -142,7 +142,7 @@ def paint(plan, name, log=print, workers=None):
                 raise RuntimeError(f"broadcast returned {got} for {txid}")
         return len(rowtxs)
 
-    with ThreadPoolExecutor(max_workers=16) as ex:
+    with ThreadPoolExecutor(max_workers=len(signed)) as ex:
         sent = sum(ex.map(send_row, signed))
     log(f"broadcast {sent} transactions in {time.time() - t0:.0f}s after block {h}; waiting for the next block")
     first = signed[0][0][0]

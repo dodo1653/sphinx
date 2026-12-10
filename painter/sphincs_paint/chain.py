@@ -7,7 +7,7 @@ import urllib.request
 
 API = "https://mempool.shrincsnet.com/api"
 FAUCET = "https://faucet.shrincsnet.com"
-UA = {"User-Agent": "sphinx-painter/1.0"}
+UA = {"User-Agent": "sphincs-painter/1.0"}
 
 
 def _req(url, data=None, ctype=None, tries=4):

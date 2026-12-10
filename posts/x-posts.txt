@@ -1,19 +1,19 @@
 === BIO (160 max)
-Paint any picture into a post-quantum Bitcoin block. Every pixel a transaction signed with SHRINCS. Open source. $SPHINX
+Paint any picture into a post-quantum Bitcoin block. Every pixel a transaction signed with SHRINCS. Open source. $SPHINCS
 
-=== 1. LAUNCH (pin; attach proof/sphinx-block.png)
+=== 1. LAUNCH (pin; attach proof/sphincs-block.png)
 Bitcoin is getting a post-quantum signature. It's called SHRINCS: Shrunken SPHINCS.
 
-$SPHINX paints any picture into a SHRINCSnet block. Every pixel is its own transaction, signed with a post-quantum key.
+$SPHINCS paints any picture into a SHRINCSnet block. Every pixel is its own transaction, signed with a post-quantum key.
 
 42x42. Open source.
 
 github.com/dodo1653/sphinx
 
 === 2. PROOF (attach the explorer screenshot of the block)
-Block BLOCK_HEIGHT on SHRINCSnet reads SPHINX.
+Block BLOCK_HEIGHT on SHRINCSnet reads SPHINCS.
 
-TX_COUNT transactions. Every pixel signed with a stateful SHRINCS key, every one carrying the $SPHINX CA.
+TX_COUNT transactions. Every pixel signed with a stateful SHRINCS key, every one carrying the $SPHINCS CA.
 
 mempool.shrincsnet.com/block/BLOCK_HEIGHT
 
@@ -22,7 +22,7 @@ Every block picture so far is 21x21.
 
 Not a style. A bug: rows of small squares leave a gap at the edge, the next row falls in, and the picture shears.
 
-SPHINX fills each gap with tiny post-quantum transactions. 42x42, four times the pixels.
+SPHINCS fills each gap with tiny post-quantum transactions. 42x42, four times the pixels.
 
 === 4. HOW
 How a block becomes a picture:
@@ -43,15 +43,15 @@ And blocks became canvases.
 === 6. RUN IT
 Paint your own:
 
-python -m sphinx_paint faucet
-python -m sphinx_paint paint --image logo.png
+python -m sphincs_paint faucet
+python -m sphincs_paint paint --image logo.png
 
 Test coins from the SHRINCSnet faucet, no node needed. Try --rows 3 first.
 
 github.com/dodo1653/sphinx
 
 === 7. CA
-$SPHINX
+$SPHINCS
 
 CA: 6FoA6ULFxht7pGXSKToVDzzQygZ1xsx8BNU8DkDSPHNX
 
