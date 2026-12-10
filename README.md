@@ -1,4 +1,4 @@
-<p align="center"><img src="proof/sphincs-block.png" width="560" alt="A SHRINCSnet block that draws the word SPHINCS"></p>
+<p align="center"><img src="brand/out/qbanner.png" width="900" alt="The Sphinx of Giza dissolving into a SHRINCSnet block"></p>
 
 <h1 align="center">SPHINCS</h1>
 
@@ -8,6 +8,7 @@ Every pixel is its own transaction, signed with a SHRINCS key.</p>
 <p align="center">
 <a href="https://x.com/SPHINCSBTC">X @SPHINCSBTC</a> ·
 <a href="docs/block-art.md">How it works</a> ·
+<a href="film/sphincs-demo.mp4">Watch it (32 s)</a> ·
 <a href="#proof">Proof on chain</a> ·
 <a href="#run-it">Run it</a>
 </p>
@@ -55,18 +56,26 @@ Draw rows of 2-unit squares and each row leaves a 2-unit gap at the right edge. 
 
 SPHINCS closes every row's gap with tiny 1 × 1 post-quantum transactions placed exactly where the explorer puts them. The result is four times the pixels on the same canvas. [The full write-up](docs/block-art.md) covers how the explorer lays out a block, the colour table, and why each row is one cluster.
 
+## Watch it
+
+[`film/sphincs-demo.mp4`](film/sphincs-demo.mp4), 32 seconds: the 1809 engraving of the Sphinx becomes 42 × 42 fee rates, each row becomes one transaction chain, every pixel is signed with SHRINCS, and the explorer draws the block square by square.
+
+Every frame is drawn by the painter's own code: the same levels (`painter/art/sphinx.json`), plan, fee rates and explorer layout that `paint` uses. Rebuild it with `cd painter && python ../film/film.py`.
+
+<p align="center"><img src="proof/sphinx-block-preview.png" width="440" alt="The sphinx block as the explorer will draw it"></p>
+
 ## Proof
 
 <a name="proof"></a>
 
-The picture at the top is the SPHINCS block as the explorer draws it, rendered by `explorer.py` from the exact transactions the painter signs: 42 rows, 1,764 pixels, plus fillers and children.
+The sphinx above is the block as the explorer will draw it, rendered by `explorer.py` from the exact transactions the painter signs: 42 rows, 1,764 pixels, 125 fillers and 42 children, 1,931 transactions, 600,600 vB.
 
 Live on SHRINCSnet:
 
 | Block | What | Result |
 |---|---|---|
 | [806](https://mempool.shrincsnet.com/block/00000140242e0abe0f31b9bbd0ed276d0c759f86883c7b36c3afe8f5052862a4) | first run: the bottom 3 rows | 137 of 137 transactions in the block, in exactly the planned order |
-| *next* | SPHINCS wordmark, 42 × 42 | queued |
+| *next* | the Sphinx, 42 × 42 (`painter/art/sphinx.json`) | signed and broadcast in one block interval |
 
 Every row wallet was funded in one transaction signed with a SHRINCS key: [`44859ba2…4018215`](https://mempool.shrincsnet.com/tx/44859ba2b0e100944eea20147950157e2cac2fc9f1969d159ec383adf4018215).
 
@@ -88,6 +97,9 @@ python -m sphincs_paint faucet
 # paint it (try --rows 3 first: three rows, almost free)
 python -m sphincs_paint paint --image your-logo.png --name mine
 
+# or the sphinx itself
+python -m sphincs_paint paint --levels art/sphinx.json --name sphinx
+
 # redraw any block the way the explorer does
 python -m sphincs_paint verify 791 --out block_791.png
 ```
@@ -99,6 +111,8 @@ python -m sphincs_paint verify 791 --out block_791.png
 | `painter/sphincs_paint/wallet.py` | P2MR wallets: SHRINCS + P-521 leaves, durable signing counters |
 | `painter/sphincs_paint/paint.py` | Fund, sign in parallel, broadcast after a block, verify |
 | `painter/sphincs_paint/chain.py` | SHRINCSnet REST API and the faucet's proof of work |
+| `painter/art/sphinx.json` | The Sphinx of Giza as 42 × 42 colour levels (from the 1809 engraving) |
+| `film/film.py` | The demo film, drawn frame by frame from the painter's own plan and layout |
 
 ## $SPHINCS
 
@@ -108,6 +122,7 @@ python -m sphincs_paint verify 791 --out block_791.png
 
 ## Credits
 
+- **The sphinx:** *Description de l'Égypte* (1809), Pyramides de Memphis, plates 11 and 12, public domain.
 - **SHRINCS:** Jonas Nick and Mikhail Kudinov, Blockstream Research. [Draft BIP](https://github.com/SHRINCS/shrincs-bip).
 - **The cryptography upgrade proposal:** [Delving Bitcoin](https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338).
 - **SHRINCSnet** and its explorer, faucet and API: [@PortlandHODL](https://x.com/PortlandHODL), [shrincsnet.com](https://shrincsnet.com).

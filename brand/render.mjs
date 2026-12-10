@@ -7,7 +7,8 @@ const ws = new WebSocket(tg.find((x) => x.type === 'page').webSocketDebuggerUrl)
 let id = 0; const pend = new Map(); ws.onmessage = (e) => { const m = JSON.parse(e.data); if (m.id && pend.has(m.id)) { pend.get(m.id)(m); pend.delete(m.id) } }
 const send = (method, params = {}) => new Promise((r) => { const i = ++id; pend.set(i, r); ws.send(JSON.stringify({ id: i, method, params })) })
 fs.mkdirSync('out', { recursive: true })
-for (const [mode, w, h] of [['avatar', 1000, 1000], ['banner', 1500, 500], ['og', 1200, 630], ['fav', 64, 64]]) {
+const ALL = [['avatar', 1000, 1000], ['banner', 1500, 500], ['og', 1200, 630], ['fav', 64, 64], ['qbanner', 1500, 500], ['qog', 1200, 630]]
+for (const [mode, w, h] of ALL.filter(([m]) => !process.argv[3] || process.argv[3].split(',').includes(m))) {
   await send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 1, mobile: false })
   await send('Page.navigate', { url: `${BASE}/mark.html?mode=${mode}` }); await sleep(1800)
   const r = await send('Page.captureScreenshot', { format: 'png' }); fs.writeFileSync(`out/${mode}.png`, Buffer.from(r.result.data, 'base64')); console.log(mode)

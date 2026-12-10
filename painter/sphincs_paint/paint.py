@@ -135,11 +135,28 @@ def paint(plan, name, log=print, workers=None):
     h = chain.wait_for_block(h, poll=2)
     t0 = time.time()
 
-    def send_row(rowtxs):
-        for txid, hx in rowtxs:
-            got = chain.broadcast(hx)
+    def send(txid, hx):
+        # the API sits on several nodes: a child can reach one before its parent has
+        # propagated there (-25, missing inputs), so retry briefly
+        for _ in range(60):
+            try:
+                got = chain.broadcast(hx)
+            except RuntimeError as e:
+                m = str(e)
+                if "-27" in m or "already" in m:
+                    return
+                if "-25" in m:
+                    time.sleep(0.4)
+                    continue
+                raise
             if got != txid:
                 raise RuntimeError(f"broadcast returned {got} for {txid}")
+            return
+        raise RuntimeError(f"{txid}: parent never arrived")
+
+    def send_row(rowtxs):
+        for txid, hx in rowtxs:
+            send(txid, hx)
         return len(rowtxs)
 
     with ThreadPoolExecutor(max_workers=len(signed)) as ex:

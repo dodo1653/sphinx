@@ -1,6 +1,6 @@
 """sphincs painter: paint a picture into a post-quantum Bitcoin block on SHRINCSnet.
 
-  python -m sphincs_paint preview  (--text WORD | --image FILE [--tonal 0,1,19]) [--out preview.png]
+  python -m sphincs_paint preview  (--text WORD | --image FILE [--tonal 0,1,19] | --levels GRID.json) [--out preview.png]
   python -m sphincs_paint faucet                       # claim test coins to the home wallet
   python -m sphincs_paint balance
   python -m sphincs_paint paint    (--text WORD | --image FILE ...) --name NAME [--rows N]
@@ -58,6 +58,9 @@ def text_levels(word, fg=19, bg=0, frame=1, tall=2, size=P.COLS):
 
 
 def levels_from(a):
+    if a.levels:
+        with open(a.levels, encoding="utf8") as f:
+            return json.load(f)
     if a.text:
         return text_levels(a.text)
     if a.tonal:
@@ -72,6 +75,7 @@ def main():
     ap.add_argument("height", nargs="?")
     ap.add_argument("--text")
     ap.add_argument("--image")
+    ap.add_argument("--levels", help="a ready 42 x 42 grid of colour levels (JSON), e.g. art/sphinx.json")
     ap.add_argument("--tonal")
     ap.add_argument("--crop")
     ap.add_argument("--dither", action="store_true")

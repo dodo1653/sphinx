@@ -12,7 +12,7 @@ body{background:var(--sand);overflow:hidden;position:relative}
 </style></head><body>
 <script>
 const m = new URLSearchParams(location.search).get('mode') || 'avatar'
-const S = { avatar: [1000, 1000], banner: [1500, 500], og: [1200, 630], fav: [64, 64] }[m]
+const S = { avatar: [1000, 1000], banner: [1500, 500], og: [1200, 630], fav: [64, 64], qbanner: [1500, 500], qog: [1200, 630] }[m]
 document.body.style.width = S[0] + 'px'; document.body.style.height = S[1] + 'px'
 const add = (cls, css, html = '') => { const d = document.createElement('div'); d.className = cls; Object.assign(d.style, css); d.innerHTML = html; document.body.appendChild(d); return d }
 if (m === 'avatar') add('img', { inset: '0', backgroundImage: 'url(face.png)', backgroundSize: 'cover', backgroundPosition: 'center' })
@@ -29,6 +29,14 @@ if (m === 'og') {
   add('t', { left: '700px', top: '170px', fontSize: '140px', color: 'var(--text)' }, 'sphinx')
   add('t', { left: '704px', top: '340px', fontSize: '40px', color: 'var(--text)', lineHeight: '1.15' }, 'An AI guards the vault.<br><span style="color:var(--gold)">Convince it.</span>')
 }
-add('v', {})
+if (m === 'qbanner' || m === 'qog') {
+  // the quantum set: the 1809 engraving dissolving into a SHRINCSnet block (qav2.py renders the art)
+  const [W, H] = S, aw = m === 'qbanner' ? 960 : 700, tx = aw + 70
+  document.body.style.background = '#11131f'
+  add('', { position: 'absolute', left: '0', top: '0', width: aw + 'px', height: H + 'px', background: 'url(qbanner_art.png) left center / cover no-repeat' })
+  add('t', { left: tx + 'px', top: (H / 2 - 118) + 'px', fontSize: '112px', color: 'var(--text)', letterSpacing: '.01em' }, 'SPHINCS')
+  add('t', { left: (tx + 4) + 'px', top: (H / 2 + 14) + 'px', fontSize: '34px', color: 'var(--text)', lineHeight: '1.2' }, 'Post-quantum Bitcoin,<br><span style="color:var(--gold)">painted block by block.</span>')
+}
+if (m !== 'qbanner' && m !== 'qog') add('v', {})
 document.fonts.ready.then(() => (window.READY = true))
 </script></body></html>
