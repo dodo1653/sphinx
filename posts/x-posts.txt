@@ -58,3 +58,72 @@ CA: EBkZDKWpj3b8FTmWfDYkbjm3zhyP1EKLZMtYuELxSPHX
 Paired with WBTC.
 
 Code: github.com/dodo1653/sphinx
+=== A
+SHRINCS is the signature Bitcoin may use when quantum computers arrive.
+
+It's hash-based. It only trusts SHA-256, the same hash Bitcoin already runs on.
+
+No curve to break. That's the whole point.
+
+$SPHINCS
+
+=== B
+Block 806 on SHRINCSnet.
+
+137 transactions from $SPHINCS, every one signed with a post-quantum key, all landed in the exact order we planned.
+
+That's the method working on chain.
+
+mempool.shrincsnet.com/block/00000140242e0abe0f31b9bbd0ed276d0c759f86883c7b36c3afe8f5052862a4
+
+=== C
+How do you control where a transaction lands in a block?
+
+You don't send pixels. You send rows: each row is one chain of transactions with a final child that lifts the whole chain.
+
+The miner keeps each row together, in order.
+
+=== D
+Every pixel in a $SPHINCS block carries the CA in its OP_RETURN.
+
+1,764 pixels. 1,764 copies of the CA, written into a post-quantum Bitcoin block.
+
+=== E
+The colour of a square in a block explorer is its fee rate.
+
+Dark green under 1 sat/vB. Gold around 50. Orange around 100. Magenta past 1,000.
+
+So a picture in a block is a fee schedule.
+
+=== F
+Bitcoin's quantum upgrade in one line:
+
+new outputs (P2MR) that can be spent with SHRINCS, a signature no quantum computer is known to break.
+
+SHRINCSnet runs it today. We paint on it.
+
+github.com/dodo1653/sphinx
+
+=== G
+Ledger. Passport. SeedSigner.
+
+All three signed post-quantum Bitcoin transactions on SHRINCSnet within a day of it going live.
+
+The hardware is ready before the soft fork is.
+
+=== H
+Open source, no node needed.
+
+pip install pillow
+python -m sphincs_paint preview --image logo.png
+
+See what your logo looks like as a post-quantum Bitcoin block before you spend a single test coin.
+
+github.com/dodo1653/sphinx
+
+=== I
+$SPHINCS
+
+CA: EBkZDKWpj3b8FTmWfDYkbjm3zhyP1EKLZMtYuELxSPHX
+
+Paired with WBTC.
