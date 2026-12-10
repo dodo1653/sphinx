@@ -59,13 +59,13 @@ SPHINX closes every row's gap with tiny 1 × 1 post-quantum transactions placed 
 
 <a name="proof"></a>
 
-The picture at the top is the SPHINX block as the explorer will draw it. It was rendered by `explorer.py` from the exact transactions the painter signs: 42 rows, 1,764 pixels, plus fillers and children, 1,889 transactions in all.
+The picture at the top is the SPHINX block as the explorer will draw it. It was rendered by `explorer.py` from the exact transactions the painter signs: 42 rows, 1,764 pixels, plus fillers and children, 1,931 transactions in all.
 
 The painter was run live on SHRINCSnet. Its funding transaction was accepted by the network with a SHRINCS signature: [`44859ba2…4018215`](https://mempool.shrincsnet.com/tx/44859ba2b0e100944eea20147950157e2cac2fc9f1969d159ec383adf4018215). Painted blocks are listed here as they land:
 
 | Block | Picture | Transactions |
 |---|---|---|
-| *painting now* | SPHINX wordmark, 42 × 42 | 1,889 |
+| *painting now* | SPHINX wordmark, 42 × 42 | 1,931 |
 
 ## Run it
 
